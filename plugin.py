@@ -103,11 +103,11 @@ class OlmoEarthPlugin:
         # Register the Processing provider so the algorithm appears in the Toolbox.
         self.initProcessing()
 
-        # Create the primary QAction with the OlmoEarth icon to open the Processing dialog.
+        # Create the primary QAction with the OlmoEarth icon and concise tooltip.
         parent = self.iface.mainWindow() if self.iface is not None else None
         self.action = QAction(
             QIcon(str(ICON_PATH)),
-            self.tr("Download OlmoEarth Embeddings..."),
+            self.tr("OlmoEarth Embeddings"),
             parent,
         )
         self.action.triggered.connect(self.open_download_dialog)
