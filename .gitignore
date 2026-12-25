@@ -1,0 +1,36 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging, build artifacts, and virtual environments
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+*.zip
+
+# Test coverage and temporary outputs
+.coverage
+htmlcov/
+*.tmp
+*.bak
+*.log
+
+# Downloaded/test raster artifacts
+*.tif
+*.tiff
+*.aux.xml
+
+# Editor and OS metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
