@@ -1,3 +1,4 @@
+![icon](./icon.svg) 
 # OlmoEarth Embeddings (QGIS Plugin)
 
 A QGIS Processing plugin (`olmoearth_downloader`) that streams **OlmoEarth v1.3** annual 10 m satellite embeddings from [Source Cooperative](https://source.coop/olmoearth/olmoearth-v1-3-embeddings) directly into GeoTIFF rasters within QGIS.
