@@ -158,12 +158,12 @@ class DownloadOlmoEarthEmbeddingsAlgorithm(QgsProcessingAlgorithm):
             "By default, downloaded data is kept in its original native UTM projection without "
             "reprojection. Enable 'Reproject to current map projection' to warp the output to "
             "the active QGIS project CRS.\n\n"
-            "Authors:Kyaw Naing Wink, Gemini AI (Neon)\n\n"
+            "Authors: Kyaw Naing Wink, Gemini AI (Neon)\n\n"
             "version: 1.0.0\n\n"
-            "Date:2026-12-25\n\n"
+            "Date: 2026-12-25\n\n"
             "change log \n\n"
             " - version 1.0.0: first relase\n\n"
-            "email:kyawnaingwinknw@gmail.com\n\n"
+            "email: kyawnaingwinknw@gmail.com\n\n"
         )
 
     def initAlgorithm(self, config: dict[str, Any] | None = None) -> None:
