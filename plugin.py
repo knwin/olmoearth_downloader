@@ -169,7 +169,7 @@ class OlmoEarthPlugin:
             if interactive:
                 QMessageBox.information(
                     parent,
-                    self.tr("Download OlmoEarth Embeddings"),
+                    self.tr("OlmoEarth Embeddings"),
                     self.tr("All required Python dependencies are already installed."),
                 )
             return False
@@ -183,9 +183,9 @@ class OlmoEarthPlugin:
         yes_btn, no_btn = _msgbox_yes_no_buttons()
         reply = QMessageBox.question(
             parent,
-            self.tr("Download OlmoEarth Embeddings — Install Dependencies"),
+            self.tr("OlmoEarth Embeddings — Install Dependencies"),
             self.tr(
-                "The Download OlmoEarth Embeddings plugin requires additional Python libraries "
+                "The OlmoEarth Embeddings plugin requires additional Python libraries "
                 f"that are not yet installed in your QGIS environment:\n\n"
                 f"  {', '.join(specs)}\n\n"
                 "Would you like to install them now in the background using pip?"
@@ -229,7 +229,7 @@ class OlmoEarthPlugin:
             else:
                 QMessageBox.information(
                     parent,
-                    self.tr("Download OlmoEarth Embeddings"),
+                    self.tr("OlmoEarth Embeddings"),
                     self.tr(
                         "pip finished installing packages, but QGIS may need a restart to load: "
                         f"{', '.join(still_missing)}."
