@@ -157,7 +157,11 @@ class DownloadOlmoEarthEmbeddingsAlgorithm(QgsProcessingAlgorithm):
             "selected year. For multi-year runs, each year is saved as <output>_<year>.tif.\n\n"
             "By default, downloaded data is kept in its original native UTM projection without "
             "reprojection. Enable 'Reproject to current map projection' to warp the output to "
-            "the active QGIS project CRS."
+            "the active QGIS project CRS.\n\n"
+            "ver: 1.0.0\n\n"
+            "Date:2026-12-25\n\n"
+            "change log version 1.0.0: first relase\n\n"
+            "email:kyawnaingwinknw@gmail.com\n\n"
         )
 
     def initAlgorithm(self, config: dict[str, Any] | None = None) -> None:
